@@ -1,0 +1,15 @@
+graphhopper:
+  datareader.file: data/pakistan-260224.osm.pbf
+  graph.location: data/pakistan-ghrouting
+  profiles:
+    - name: car
+      vehicle: car
+      weighting: fastest
+
+server:
+  application_connectors:
+    - type: http
+      port: 8989
+  admin_connectors:
+    - type: http
+      port: 8990

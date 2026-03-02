@@ -1,0 +1,23 @@
+# Large data files (downloaded/generated at runtime)
+*.mbtiles
+*.osm.pbf
+*.jar
+*.log
+*.zip
+
+# GraphHopper cached routing graph
+pakistan-ghrouting/
+
+# Planetiler working directories
+data/sources/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# React build output (can be rebuilt)
+web/dist/
+
+# OS
+.DS_Store
+Thumbs.db
